@@ -1,0 +1,6 @@
+aten::conv2d 28901376
+aten::addmm 8381860608
+aten::mul 1430016
+aten::bmm 280283136
+aten::add 6106946
+aten::mm 346816512

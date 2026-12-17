@@ -1,0 +1,3 @@
+Checks passed. Sensor bypass, causal masking, ordered probabilities. Synthetic unit tests only.
+parameters 27519354 5633288
+Torch 2.8.0+cpu
